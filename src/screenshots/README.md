@@ -18,8 +18,7 @@ A React-based E-Book Library application for learning programming concepts throu
 
 ## Screenshot
 
-![Home Page](src/screenshots/home.png)
-
+![Home Page](screenshots/home.png)
 ## Author
 
 Sandip Atram
